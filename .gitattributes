@@ -1,0 +1,3 @@
+# 行尾照原樣存。build.sh 被轉成 CRLF 的話，`#!/bin/sh` 後面會多一個 \r，
+# 在 Mac／Linux 上就執行不了；Setup.cs 帶 UTF-8 BOM，也不要被動到。
+* -text

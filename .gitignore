@@ -1,0 +1,6 @@
+# 發布資產不進 git：GitHub 單檔上限 100 MB，而遊戲 zip 有 612 MB。
+# 它們走 Release 資產（公開 repo 的 Release 下載不計頻寬，單檔上限 2 GB）。
+*.zip
+*.7z
+NosMania Setup.exe
+NosMania-*.exe
