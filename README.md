@@ -4,7 +4,7 @@
 
 ## 下載
 
-到 [Releases](https://github.com/xu3545k7/release/releases/latest) 下載 **`NosMania Setup.exe`**（約 28 KB），按兩下。
+到 [Releases](https://github.com/xu3545k7/release/releases/latest) 下載 **`NosMania-Setup.exe`**（約 28 KB），按兩下。
 
 選個安裝位置，按「安裝」。剩下的它自己處理：抓遊戲本體和製譜器、擺好、在桌面放捷徑，裝完把遊戲打開。要下載約 870 MB，裝好佔 1.4 GB。
 
@@ -34,7 +34,7 @@
 
 | 檔 | 誰用 |
 |---|---|
-| `NosMania Setup.exe` | **你下載這一個** |
+| `NosMania-Setup.exe` | **你下載這一個** |
 | `NosMania-Game-Windows.zip` | 安裝器自己抓 |
 | `NosMania-ChartMaker-Windows.exe` | 安裝器自己抓 |
 

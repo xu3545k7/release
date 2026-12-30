@@ -7,7 +7,7 @@ sha256，不在 `game_bases` 裡就整包拒裝），新玩家那條路走不通
 
 ## 玩家看到的
 
-1. 下載 `NosMania Setup.exe`（27 KB），按兩下。
+1. 下載 `NosMania-Setup.exe`（27 KB），按兩下。
 2. 一個視窗：安裝位置（預設 `%LOCALAPPDATA%\Programs\NosMania`）、要不要製譜器、要不要桌面捷徑。
 3. 按「安裝」，看進度條，裝完遊戲自己開起來。
 
@@ -62,7 +62,7 @@ https://github.com/xu3545k7/release/releases/latest/download/NosMania-ChartMaker
 2. 上傳三個資產，**檔名要完全一樣**：
    - `NosMania-Game-Windows.zip`
    - `NosMania-ChartMaker-Windows.exe`
-   - `NosMania Setup.exe`（玩家下載的那一支）
+   - `NosMania-Setup.exe`（玩家下載的那一支）
 
    `latest/download/` **只看最新那一個 Release**。所以之後只改了遊戲、開新 Release 時，
    製譜器那支也要一起傳進去，否則安裝器抓不到它。
@@ -99,7 +99,7 @@ zip 的根目錄直接是一顆顆曲目資料夾（不再包一層 `UserSongs`�
 不必先上傳就能跑完整條路：
 
 ```sh
-"./NosMania Setup.exe" --source <放著兩個資產的資料夾> --silent <安裝到哪> --no-launch --no-shortcut
+"./NosMania-Setup.exe" --source <放著兩個資產的資料夾> --silent <安裝到哪> --no-launch --no-shortcut
 ```
 
 `--silent` 走的是和視窗完全相同的 `Installer.Run`，結果寫在安裝資料夾的 `setup.log`。

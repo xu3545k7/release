@@ -15,9 +15,9 @@ if not b.startswith(b'\xef\xbb\xbf'):
 CSC="C:/Windows/Microsoft.NET/Framework64/v4.0.30319/csc.exe"
 "$CSC" -nologo -target:winexe -optimize+ -platform:anycpu \
   -win32manifest:app.manifest \
-  -out:"NosMania Setup.exe" \
+  -out:"NosMania-Setup.exe" \
   -r:System.dll -r:System.Core.dll -r:System.Drawing.dll -r:System.Windows.Forms.dll \
   -r:System.Net.Http.dll -r:System.IO.Compression.dll -r:System.IO.Compression.FileSystem.dll \
   Setup.cs 2>&1 | grep -vE '^$|only supports language|see http|Copyright|Compiler version|^for C# 5' || true
 
-ls -l "NosMania Setup.exe"
+ls -l "NosMania-Setup.exe"
